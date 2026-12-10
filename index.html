@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <title>Hasnaat AI Studio</title><link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark">✦</div><div><b>HASNAAT AI</b><small>PERSONAL STUDIO</small></div></div>
+    <button class="new-chat" id="newChat">＋ <span>New conversation</span></button>
+    <div class="side-label">WORKSPACE</div>
+    <button class="nav-item active" data-mode="assistant">✧ <span>AI Assistant</span></button>
+    <button class="nav-item" data-mode="website">⌘ <span>Website Builder</span></button>
+    <button class="nav-item" data-mode="flutter">▣ <span>Flutter App Builder</span></button>
+    <button class="nav-item" data-mode="study">◈ <span>Study & Research</span></button>
+    <div class="side-card"><div class="pulse"></div><div><b>Gemini engine</b><small id="statusText">Checking connection…</small></div></div>
+    <div class="sidebar-foot">PRIVATE LOCAL WORKSPACE<br><span>Keep your API key secure</span></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div><span class="eyebrow">YOUR CREATIVE WORKSPACE</span><h1 id="modeTitle">Personal AI Assistant</h1></div><div class="top-right"><span class="secure">● Local & private</span><div class="avatar">H</div></div></header>
+    <section class="content">
+      <div class="welcome" id="welcome">
+        <div class="hero-icon">✦</div><div class="eyebrow">ONE ASSISTANT. MANY POSSIBILITIES.</div>
+        <h2>What are we <span>building today?</span></h2>
+        <p>Ask anything, share a screenshot, create a website, or turn your idea into a Flutter app.</p>
+        <div class="quick-grid">
+          <button class="quick-card" data-prompt="Build a modern responsive portfolio website for a student developer, with a dark theme, projects, skills, contact form and mobile navigation."><i>⌘</i><b>Build a website</b><small>From one simple instruction</small></button>
+          <button class="quick-card" data-prompt="Create a Flutter student productivity app in Dart with dashboard, tasks, notes and bottom navigation."><i>▣</i><b>Create a Flutter app</b><small>Generate Dart project files</small></button>
+          <button class="quick-card" data-prompt="Explain REST APIs in easy English with a practical Python FastAPI example and exercises."><i>◈</i><b>Learn something</b><small>Step-by-step explanations</small></button>
+          <button class="quick-card" data-prompt="Help me plan my day with focused study blocks, coding practice and breaks."><i>◷</i><b>Plan my work</b><small>Organize your next steps</small></button>
+        </div>
+      </div>
+      <div class="chat-area" id="chatArea" aria-live="polite"></div>
+      <div class="composer-wrap">
+        <div class="attachment" id="attachmentInfo" hidden></div>
+        <div class="composer">
+          <label class="attach-btn" title="Attach an image">＋<input id="imageInput" type="file" accept="image/*" hidden></label>
+          <textarea id="prompt" rows="1" placeholder="Tell your AI what you need… (Enter to send, Shift+Enter for new line)"></textarea>
+          <button id="sendBtn" class="send-btn" aria-label="Send">↑</button>
+        </div>
+        <div class="composer-meta"><span>Gemini can make mistakes. Review generated code before running it.</span><span id="tokenInfo">Ready</span></div>
+      </div>
+    </section>
+  </main>
+</div>
+<script src="/static/app.js"></script>
+</body></html>
